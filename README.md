@@ -1,37 +1,23 @@
-# Hola, soy Claudio 👋
+# Hola, soy Claudio
 
 Construyo productos y sistemas digitales.
 
-Llevo años moviéndome entre desarrollo, integración, datos, infraestructura y operación de sistemas reales. Últimamente también estoy explorando cómo incorporar automatización e IA allí donde realmente aportan valor.
+A lo largo de mi trayectoria profesional he trabajado en desarrollo de software, integración de sistemas, datos, infraestructura y automatización de procesos.
 
-Me interesa especialmente trabajar en problemas donde varias piezas tienen que encajar bien, no solo escribir código aislado.
+Mi perfil es transversal. Trabajo tanto en la construcción de nuevas soluciones como en la integración, mantenimiento y evolución de sistemas existentes. Esa combinación me permite abordar los proyectos desde una perspectiva que conecta el desarrollo de software con las necesidades del negocio y la operativa diaria.
 
-## Por aquí encontrarás
+## Repositorios destacados
 
-- proyectos y herramientas que merece la pena compartir;
-- experimentos técnicos;
-- documentación reutilizable;
-- pequeñas piezas nacidas de problemas reales;
-- código que acompaña a contenidos publicados en mi web.
+### [git-github-windows-setup](https://github.com/cgonzalezdai/git-github-windows-setup)
 
-No intento convertir GitHub en un escaparate de todas las tecnologías que he utilizado. Prefiero publicar cosas que tengan una razón para estar aquí.
+Configuración de Git y GitHub en Windows y WSL para entornos profesionales de desarrollo.
 
-## Ahora mismo
+### [windows-recovery-cheatsheet](https://github.com/cgonzalezdai/windows-recovery-cheatsheet)
 
-Estoy trabajando especialmente en:
-
-`productos digitales` · `automatización` · `integraciones` · `IA aplicada` · `agentes` · `sistemas`
-
-## Algunas cosas públicas
-
-### [`git-github-windows-setup`](https://github.com/cgonzalezdai/git-github-windows-setup)
-
-Configuración práctica y razonada de Git y GitHub en Windows, incluyendo su convivencia con WSL en un entorno profesional de desarrollo.
+Referencia técnica de herramientas, comandos y procedimientos para el diagnóstico y la recuperación de sistemas Windows 11.
 
 ---
 
-Más sobre lo que construyo, pruebo y aprendo:
+En [**claudiogonzalez.es**](https://claudiogonzalez.es) publico artículos sobre desarrollo de software, sistemas, automatización e inteligencia artificial, además de proyectos y documentación técnica.
 
-**[claudiogonzalez.es](https://claudiogonzalez.es)**
-
-También estoy en **[LinkedIn](https://www.linkedin.com/in/cgonzalezdai)**.
+También puedes encontrarme en [**LinkedIn**](https://www.linkedin.com/in/cgonzalezdai/).
