@@ -8,6 +8,10 @@ Mi perfil es transversal. Trabajo tanto en la construcción de nuevas soluciones
 
 ## Repositorios destacados
 
+### [python-windows-script-launcher](https://github.com/cgonzalezdai/python-windows-script-launcher)
+
+Automatización de la ejecución de scripts Python en Windows mediante la gestión de entornos virtuales locales y sus dependencias.
+
 ### [git-github-windows-setup](https://github.com/cgonzalezdai/git-github-windows-setup)
 
 Configuración de Git y GitHub en Windows y WSL para entornos profesionales de desarrollo.
